@@ -1,0 +1,38 @@
+{
+  "name": "journalism-tools",
+  "version": "1.0.0",
+  "description": "Plugin local con skills para verificación de fuentes, análisis de redes sociales y visualización de datos.",
+  "author": {
+    "name": "Arlyf",
+    "email": "[TODO: email]",
+    "url": "[TODO: url]"
+  },
+  "homepage": "[TODO: homepage]",
+  "repository": "[TODO: repository]",
+  "license": "MIT",
+  "keywords": [
+    "journalism",
+    "verification",
+    "social-media",
+    "visualization"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Journalism Tools",
+    "shortDescription": "Verificación, redes y visualización",
+    "longDescription": "Plugin local que agrupa skills para verificación de fuentes, análisis de redes sociales y visualización de datos con trazabilidad.",
+    "developerName": "Arlyf",
+    "category": "Productivity",
+    "capabilities": [
+      "Write"
+    ],
+    "websiteURL": "[TODO: website]",
+    "privacyPolicyURL": "[TODO: privacy]",
+    "termsOfServiceURL": "[TODO: terms]",
+    "defaultPrompt": [
+      "Verifica una afirmación con fuentes confiables.",
+      "Compara cuentas públicas de Instagram.",
+      "Crea una visualización desde un Excel."
+    ]
+  }
+}
